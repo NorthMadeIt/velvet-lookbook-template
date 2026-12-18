@@ -1,0 +1,21 @@
+[
+  {
+    "id": "gallery-opening",
+    "title": "Gallery Opening",
+    "modelImage": "/models/model-1.jpg",
+    "hotspots": [
+      {
+        "id": "hs1",
+        "x": 48,
+        "y": 32,
+        "productId": "sarna-puffer"
+      },
+      {
+        "id": "hs2",
+        "x": 51,
+        "y": 68,
+        "productId": "sarna-puffer"
+      }
+    ]
+  }
+]

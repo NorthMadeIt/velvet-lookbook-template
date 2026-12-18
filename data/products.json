@@ -1,0 +1,13 @@
+[
+  {
+    "id": "sarna-puffer",
+    "name": "Sarna Puffer Jacket",
+    "price": 495,
+    "colors": [
+      { "name": "Green", "hex": "#2E7D32", "image": "/products/sarna-green.jpg" },
+      { "name": "Black", "hex": "#111111", "image": "/products/sarna-black.jpg" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "images": ["/products/sarna-green.jpg"]
+  }
+]
